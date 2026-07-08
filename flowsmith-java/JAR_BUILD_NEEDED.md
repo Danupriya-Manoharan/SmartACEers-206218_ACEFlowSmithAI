@@ -11,6 +11,7 @@ NOT contain the new classes:
 Until you rebuild, the `--mapping` option has no effect. Rebuilding is required
 for the feature to exist in the running jar.
 
+
 ## Good news: no external dependencies
 
 Mapping documents are read as **CSV** by a pure-Java parser, so there is
