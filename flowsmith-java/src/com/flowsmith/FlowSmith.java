@@ -307,7 +307,7 @@ public class FlowSmith {
         // Locate the generated project and its message flow.
         Path workspace = opt.containsKey("workspace")
                 ? Paths.get(opt.get("workspace"))
-                : Paths.get(System.getProperty("user.home"), "git", "f", "FlowSmith_Generated");
+                : Paths.get(System.getProperty("user.home"), "git", "FlowSmith_Generated");
         Path projectDir = workspace.resolve(projectName);
         if (!Files.isDirectory(projectDir)) {
             System.out.println("ERROR: generated project not found: " + projectDir);
